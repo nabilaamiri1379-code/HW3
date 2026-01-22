@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+header {
+    background-color: #0b1618e7;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    text-transform: uppercase;
+
+}
+body {
+background-color: black;}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+    margin-top: 5px;
+
+}
+
+.btn {
+    background-color: #7e1313;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+/* #video {
+    width: 1000px;
+    height: 500px;
+   
+
+} */
+div {
+   display: flex;
+     justify-content: center;
+     gap: 20px;  
+     background: linear-gradient(black, red,black);
+
+}
+@keyframes move{
+    0%{top:60px}
+   50%{top:140px}
+   100%{top:60px }
+
+}
+h4{
+    animation-name: move;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+h4 {
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: rgb(165, 144, 26);
+    font-family: Poppins, 'Segoe UI', Tahoma, ;
+  
+}
+
+section ul {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+section ul li {
+    list-style: none;
+}
+
+section ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section ul li a:hover {
+    text-decoration: underline;
+}
